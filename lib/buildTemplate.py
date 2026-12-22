@@ -112,6 +112,7 @@ def antsMult(caselist, outPrefix):
                            '-c', '2',
                            '-j', str(N_core) if N_core else str(N_proc),
                            '-f', '8x4x2x1',
+                           '-q', '100x70x20x0',
                            '-o', outPrefix,
                            caselist]), shell= True, stdout= f, stderr= sys.stdout)
 
